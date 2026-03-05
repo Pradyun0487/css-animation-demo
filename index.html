@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation in CSS</title>
+    <style>
+       body {
+            
+            background-color: rgb(15, 15, 15);
+        }
+        body>div:first-child {
+            width: 600px;
+            height: 600px;
+            background-color: rgb(250, 157, 19);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            animation: color;
+            animation-duration: 5s;
+            animation-iteration-count: 5;
+            animation-delay: 0s;
+            animation-timing-function: linear;
+
+        }
+         
+        
+
+
+          @keyframes color {
+            0% {
+                background-color: rgb(250, 157, 19);
+            }
+
+            25% {
+                background-color: rgb(219, 250, 19);
+            }
+
+            50% {
+                background-color: rgb(157, 19, 250);
+            }
+
+            75% {
+                background-color: rgb(49, 15, 221);
+            }
+
+            100% {
+                background-color: rgb(227, 43, 11);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+       
+    </div>
+</body>
+
+</html>
